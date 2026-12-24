@@ -22,6 +22,7 @@ The entry door is a real relative link, and internal navigation defaults to visi
 | `writing.html` / `post.html` | Writing index and query-driven post detail (`?slug=...`). |
 | `projects.html` / `project.html` | Project index and query-driven project detail (`?slug=...`). |
 | `now.html` | Current learning, building, and thinking snapshot. |
+| `avian-visitors-site/index.html` | Redirect for the old address of the retired `avian-visitors-site` repository; leads to `https://birds.anjouzz.com/how/` and keeps `#frame`. |
 | `assets/css/tokens.css` | Shared colors, typography, spacing, widths, focus, and motion tokens. |
 | `assets/css/site.css` | Internal-page shell, editorial components, responsive layouts, cursor states, and accessibility rules. |
 | `assets/css/entry.css` | Entry-scene composition, animation, responsive behavior, and transition states. |
